@@ -1,0 +1,8 @@
+C:/Users/Андрей/Documents/lb44/build/Qt6-Debug/CMakeFiles/lb44.dir
+C:/Users/Андрей/Documents/lb44/build/Qt6-Debug/CMakeFiles/edit_cache.dir
+C:/Users/Андрей/Documents/lb44/build/Qt6-Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/Андрей/Documents/lb44/build/Qt6-Debug/CMakeFiles/list_install_components.dir
+C:/Users/Андрей/Documents/lb44/build/Qt6-Debug/CMakeFiles/install.dir
+C:/Users/Андрей/Documents/lb44/build/Qt6-Debug/CMakeFiles/install/local.dir
+C:/Users/Андрей/Documents/lb44/build/Qt6-Debug/CMakeFiles/lb44_autogen_timestamp_deps.dir
+C:/Users/Андрей/Documents/lb44/build/Qt6-Debug/CMakeFiles/lb44_autogen.dir

@@ -1,0 +1,445 @@
+lb44_autogen/timestamp: \
+	C:/Program\ Files\ (x86)/Windows\ Kits/10/include/10.0.26100.0/ucrt/assert.h \
+	C:/Program\ Files\ (x86)/Windows\ Kits/10/include/10.0.26100.0/ucrt/corecrt.h \
+	C:/Program\ Files\ (x86)/Windows\ Kits/10/include/10.0.26100.0/ucrt/corecrt_malloc.h \
+	C:/Program\ Files\ (x86)/Windows\ Kits/10/include/10.0.26100.0/ucrt/corecrt_memcpy_s.h \
+	C:/Program\ Files\ (x86)/Windows\ Kits/10/include/10.0.26100.0/ucrt/corecrt_memory.h \
+	C:/Program\ Files\ (x86)/Windows\ Kits/10/include/10.0.26100.0/ucrt/corecrt_search.h \
+	C:/Program\ Files\ (x86)/Windows\ Kits/10/include/10.0.26100.0/ucrt/corecrt_stdio_config.h \
+	C:/Program\ Files\ (x86)/Windows\ Kits/10/include/10.0.26100.0/ucrt/corecrt_wstdio.h \
+	C:/Program\ Files\ (x86)/Windows\ Kits/10/include/10.0.26100.0/ucrt/corecrt_wstdlib.h \
+	C:/Program\ Files\ (x86)/Windows\ Kits/10/include/10.0.26100.0/ucrt/corecrt_wstring.h \
+	C:/Program\ Files\ (x86)/Windows\ Kits/10/include/10.0.26100.0/ucrt/errno.h \
+	C:/Program\ Files\ (x86)/Windows\ Kits/10/include/10.0.26100.0/ucrt/stddef.h \
+	C:/Program\ Files\ (x86)/Windows\ Kits/10/include/10.0.26100.0/ucrt/stdio.h \
+	C:/Program\ Files\ (x86)/Windows\ Kits/10/include/10.0.26100.0/ucrt/stdlib.h \
+	C:/Program\ Files\ (x86)/Windows\ Kits/10/include/10.0.26100.0/ucrt/string.h \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/algorithm \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/array \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/atomic \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/cassert \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/chrono \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/climits \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/cmath \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/concurrencysal.h \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/cstddef \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/cstdint \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/cstdlib \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/cstring \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/functional \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/initializer_list \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/iterator \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/limits \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/limits.h \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/list \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/map \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/memory \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/new \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/numeric \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/optional \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/sal.h \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/set \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/stdarg.h \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/stdbool.h \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/string \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/string_view \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/tuple \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/type_traits \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/unordered_map \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/unordered_set \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/utility \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/vadefs.h \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/variant \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/vcruntime.h \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/vcruntime_string.h \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/vector \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/version \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/yvals.h \
+	C:/Program\ Files/Microsoft\ Visual\ Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include/yvals_core.h \
+	C:/Users/Андрей/Documents/lb44/CMakeLists.txt \
+	C:/Users/Андрей/Documents/lb44/build/Qt6-Debug/.qtc/package-manager/auto-setup.cmake \
+	C:/Users/Андрей/Documents/lb44/build/Qt6-Debug/CMakeFiles/4.1.1/CMakeCXXCompiler.cmake \
+	C:/Users/Андрей/Documents/lb44/build/Qt6-Debug/CMakeFiles/4.1.1/CMakeRCCompiler.cmake \
+	C:/Users/Андрей/Documents/lb44/build/Qt6-Debug/CMakeFiles/4.1.1/CMakeSystem.cmake \
+	C:/Users/Андрей/Documents/lb44/main.cpp \
+	C:/Users/Андрей/Documents/lb44/mainwindow.cpp \
+	C:/Users/Андрей/Documents/lb44/mainwindow.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/q17memory.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/q20bit.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/q20functional.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/q20iterator.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/q20memory.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/q20type_traits.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/q20utility.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/q23type_traits.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/q23utility.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qalgorithms.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qalloc.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qanystringview.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qarraydata.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qarraydataops.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qarraydatapointer.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qassert.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qatomic.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qatomic_cxx11.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qbasicatomic.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qbindingstorage.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qbytearray.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qbytearrayalgorithms.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qbytearraylist.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qbytearrayview.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qchar.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qcheckedint_impl.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qcompare.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qcompare_impl.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qcomparehelpers.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qcompilerdetection.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qconfig.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qconstructormacros.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qcontainerfwd.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qcontainerinfo.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qcontainertools_impl.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qcontiguouscache.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qdarwinhelpers.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qdatastream.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qdebug.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qendian.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qexceptionhandling.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qflags.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qfloat16.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qforeach.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qfunctionaltools_impl.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qfunctionpointer.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qgenericatomic.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qglobal.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qglobalstatic.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qhash.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qhashfunctions.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qiodevicebase.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qiterable.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qiterator.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qlatin1stringview.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qline.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qlist.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qlogging.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qmalloc.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qmap.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qmargins.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qmath.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qmetacontainer.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qmetaobject.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qmetatype.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qminmax.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qnamespace.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qnumeric.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qobject.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qobject_impl.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qobjectdefs.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qobjectdefs_impl.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qoverload.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qpair.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qpoint.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qprocessordetection.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qrect.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qrefcount.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qscopedpointer.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qscopeguard.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qset.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qshareddata.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qshareddata_impl.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qsharedpointer.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qsharedpointer_impl.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qsize.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qspan.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qstdlibdetection.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qstring.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qstringalgorithms.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qstringbuilder.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qstringconverter.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qstringconverter_base.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qstringfwd.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qstringlist.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qstringmatcher.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qstringtokenizer.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qstringview.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qswap.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qsysinfo.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qsystemdetection.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qtaggedpointer.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qtclasshelpermacros.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qtconfiginclude.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qtconfigmacros.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qtcore-config.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qtcoreexports.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qtcoreglobal.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qtdeprecationdefinitions.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qtdeprecationmarkers.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qtenvironmentvariables.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qtextstream.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qtformat_impl.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qtmetamacros.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qtnoop.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qtpreprocessorsupport.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qtresource.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qttranslation.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qttypetraits.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qtversion.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qtversionchecks.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qtypeinfo.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qtypes.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qutf8stringview.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qvariant.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qvarlengtharray.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qversiontagging.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qxptype_traits.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtCore/qyieldcpu.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtGui/qaction.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtGui/qbitmap.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtGui/qbrush.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtGui/qcolor.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtGui/qcursor.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtGui/qfont.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtGui/qfontinfo.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtGui/qfontmetrics.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtGui/qfontvariableaxis.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtGui/qicon.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtGui/qimage.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtGui/qkeysequence.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtGui/qpaintdevice.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtGui/qpalette.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtGui/qpixelformat.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtGui/qpixmap.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtGui/qpolygon.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtGui/qregion.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtGui/qrgb.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtGui/qrgba64.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtGui/qtgui-config.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtGui/qtguiexports.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtGui/qtguiglobal.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtGui/qtransform.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtGui/qwindowdefs.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtGui/qwindowdefs_win.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtWidgets/QButtonGroup \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtWidgets/QMainWindow \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtWidgets/qbuttongroup.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtWidgets/qmainwindow.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtWidgets/qsizepolicy.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtWidgets/qtabwidget.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtWidgets/qtwidgets-config.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtWidgets/qtwidgetsexports.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtWidgets/qtwidgetsglobal.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/include/QtWidgets/qwidget.h \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/FindWrapAtomic.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/Qt6Config.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/Qt6ConfigExtras.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/Qt6ConfigVersion.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/Qt6ConfigVersionImpl.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/Qt6Dependencies.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/Qt6Targets.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/Qt6TargetsPrecheck.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/Qt6VersionlessAliasTargets.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtFeature.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtFeatureCommon.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtInstallPaths.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicAndroidHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicAppleHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicCMakeEarlyPolicyHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicCMakeHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicCMakeVersionHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicExternalProjectHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicFinalizerHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicFindPackageHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicGitHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicPluginHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicPluginHelpers_v2.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicSbomAttributionHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicSbomCommonGenerationHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicSbomCpeHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicSbomCycloneDXHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicSbomDepHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicSbomDocumentNamespaceHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicSbomFileHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicSbomGenerationCycloneDXHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicSbomGenerationHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicSbomHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicSbomLicenseHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicSbomOpsHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicSbomPurlHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicSbomPythonHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicSbomQtEntityHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicSbomSystemDepHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicTargetHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicTestHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicToolHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicWalkLibsHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6/QtPublicWindowsHelpers.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Core/Qt6CoreAdditionalTargetInfo.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Core/Qt6CoreConfig.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Core/Qt6CoreConfigExtras.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Core/Qt6CoreConfigVersion.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Core/Qt6CoreConfigVersionImpl.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Core/Qt6CoreDependencies.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Core/Qt6CoreMacros.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Core/Qt6CoreTargets-debug.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Core/Qt6CoreTargets-release.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Core/Qt6CoreTargets.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Core/Qt6CoreTargetsPrecheck.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Core/Qt6CoreTransitiveExtras.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Core/Qt6CoreVersionlessAliasTargets.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6CoreTools/Qt6CoreToolsAdditionalTargetInfo.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6CoreTools/Qt6CoreToolsConfig.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6CoreTools/Qt6CoreToolsConfigVersion.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6CoreTools/Qt6CoreToolsConfigVersionImpl.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6CoreTools/Qt6CoreToolsDependencies.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6CoreTools/Qt6CoreToolsTargets-debug.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6CoreTools/Qt6CoreToolsTargets-release.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6CoreTools/Qt6CoreToolsTargets.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6CoreTools/Qt6CoreToolsTargetsPrecheck.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6CoreTools/Qt6CoreToolsVersionlessTargets.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateAdditionalTargetInfo.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateConfig.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateConfigVersion.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateConfigVersionImpl.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateTargets-debug.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateTargets-release.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateTargets.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateTargetsPrecheck.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateTransitiveExtras.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateVersionlessAliasTargets.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6GuiAdditionalTargetInfo.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6GuiConfigVersion.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6GuiConfigVersionImpl.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6GuiDependencies.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6GuiPlugins.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6GuiTargets-debug.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6GuiTargets-release.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6GuiTargets.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6GuiTargetsPrecheck.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6GuiTransitiveExtras.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6GuiVersionlessAliasTargets.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QGifPluginAdditionalTargetInfo.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QGifPluginConfig.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QGifPluginTargets-debug.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QGifPluginTargets-release.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QGifPluginTargets.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QGifPluginTargetsPrecheck.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QICOPluginAdditionalTargetInfo.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QICOPluginConfig.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QICOPluginTargets-debug.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QICOPluginTargets-release.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QICOPluginTargets.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QICOPluginTargetsPrecheck.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QJpegPluginAdditionalTargetInfo.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QJpegPluginConfig.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QJpegPluginTargets-debug.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QJpegPluginTargets-release.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QJpegPluginTargets.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QJpegPluginTargetsPrecheck.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginAdditionalTargetInfo.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginConfig.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginTargets-debug.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginTargets-release.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginTargets.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginTargetsPrecheck.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginAdditionalTargetInfo.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginConfig.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginTargets-debug.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginTargets-release.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginTargets.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginTargetsPrecheck.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginAdditionalTargetInfo.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginConfig.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginTargets-debug.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginTargets-release.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginTargets.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginTargetsPrecheck.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QWindowsDirect2DIntegrationPluginAdditionalTargetInfo.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QWindowsDirect2DIntegrationPluginConfig.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QWindowsDirect2DIntegrationPluginTargets-debug.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QWindowsDirect2DIntegrationPluginTargets-release.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QWindowsDirect2DIntegrationPluginTargets.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QWindowsDirect2DIntegrationPluginTargetsPrecheck.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QWindowsIntegrationPluginAdditionalTargetInfo.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QWindowsIntegrationPluginConfig.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QWindowsIntegrationPluginTargets-debug.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QWindowsIntegrationPluginTargets-release.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QWindowsIntegrationPluginTargets.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Gui/Qt6QWindowsIntegrationPluginTargetsPrecheck.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6GuiTools/Qt6GuiToolsAdditionalTargetInfo.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6GuiTools/Qt6GuiToolsConfig.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6GuiTools/Qt6GuiToolsConfigVersion.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6GuiTools/Qt6GuiToolsConfigVersionImpl.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6GuiTools/Qt6GuiToolsDependencies.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6GuiTools/Qt6GuiToolsTargets-debug.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6GuiTools/Qt6GuiToolsTargets-release.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6GuiTools/Qt6GuiToolsTargets.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6GuiTools/Qt6GuiToolsTargetsPrecheck.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6GuiTools/Qt6GuiToolsVersionlessTargets.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Widgets/Qt6QModernWindowsStylePluginAdditionalTargetInfo.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Widgets/Qt6QModernWindowsStylePluginConfig.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Widgets/Qt6QModernWindowsStylePluginTargets-debug.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Widgets/Qt6QModernWindowsStylePluginTargets-release.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Widgets/Qt6QModernWindowsStylePluginTargets.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Widgets/Qt6QModernWindowsStylePluginTargetsPrecheck.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Widgets/Qt6WidgetsAdditionalTargetInfo.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Widgets/Qt6WidgetsConfig.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Widgets/Qt6WidgetsConfigVersion.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Widgets/Qt6WidgetsConfigVersionImpl.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Widgets/Qt6WidgetsDependencies.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Widgets/Qt6WidgetsMacros.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Widgets/Qt6WidgetsPlugins.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Widgets/Qt6WidgetsTargets-debug.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Widgets/Qt6WidgetsTargets-release.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Widgets/Qt6WidgetsTargets.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Widgets/Qt6WidgetsTargetsPrecheck.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Widgets/Qt6WidgetsTransitiveExtras.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6Widgets/Qt6WidgetsVersionlessAliasTargets.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsAdditionalTargetInfo.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsConfig.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsConfigVersion.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsConfigVersionImpl.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsDependencies.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargets-debug.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargets-release.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargets.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargetsPrecheck.cmake \
+	F:/Cplus/qt_sample_app/ext/qt-6.12.0-win10-22H2-x64-msvc-194/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsVersionlessTargets.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/CMakeCXXInformation.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/CMakeCheckCompilerFlagCommonPatterns.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/CMakeCommonLanguageInclude.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/CMakeFindDependencyMacro.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/CMakeGenericSystem.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/CMakeInitializeConfigs.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/CMakeLanguageInformation.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/CMakeRCInformation.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/CMakeSystemSpecificInformation.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/CMakeSystemSpecificInitialize.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/CheckCXXCompilerFlag.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/CheckCXXSourceCompiles.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/CheckIncludeFileCXX.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/CheckLibraryExists.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/Compiler/CMakeCommonCompilerMacros.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/Compiler/MSVC-CXX.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/Compiler/MSVC.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/FindPackageHandleStandardArgs.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/FindPackageMessage.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/FindThreads.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/GNUInstallDirs.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/Internal/CMakeCXXLinkerInformation.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/Internal/CMakeCommonLinkerInformation.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/Internal/CheckCompilerFlag.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/Internal/CheckFlagCommonConfig.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/Internal/CheckSourceCompiles.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/Linker/MSVC-CXX.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/Linker/MSVC.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/Platform/Linker/Windows-MSVC-CXX.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/Platform/Linker/Windows-MSVC.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/Platform/Windows-Initialize.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/Platform/Windows-MSVC-CXX.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/Platform/Windows-MSVC.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/Platform/Windows.cmake \
+	F:/Cplusplus/share/cmake-4.1/Modules/Platform/WindowsPaths.cmake \
+	C:/Users/Андрей/Documents/lb44/mainwindow.ui \
+	F:/Cplusplus/bin/cmake.exe
